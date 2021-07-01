@@ -1,10 +1,10 @@
 ```
-DECLARE @predmetTypeId INT
-SET @predmetTypeId = 12
+DECLARE @subjectTypeId INT
+SET @subjectTypeId = 12
 
-Insert into AspNetUserUloga (AspNetUserId, UlogaId, PredmetTypeId, NaruciteljId)
-select u.id, 3, @predmetTypeId, 1
+Insert into AspNetUserRole (AspNetUserId, RoleId, SubjectTypeId, OrderId)
+select u.id, 3, @subjectTypeId , 1
 from AspNetUsers u
-join Predlagatelj p on u.Id = p.AspNetUserId
-where u.Id not in (select distinct AspNetUserId from AspNetUserUloga where predmetTypeId = @predmetTypeId)
-and p.PredlagateljTypeId = 2
+join Person p on u.Id = p.AspNetUserId
+where u.Id not in (select distinct AspNetUserId from AspNetUserUloga where subjectTypeId = @subjectTypeId)
+and p.PersonTypeId = 2
