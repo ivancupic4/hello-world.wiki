@@ -1,7 +1,7 @@
 `DECLARE @predmetTypeId INT
-SET @predmetTypeId = 12
+SET @predmetTypeId = 12`
 
-Insert into AspNetUserUloga (AspNetUserId, UlogaId, PredmetTypeId, NaruciteljId)
+`Insert into AspNetUserUloga (AspNetUserId, UlogaId, PredmetTypeId, NaruciteljId)
 select u.id, 3, @predmetTypeId, 1
 from AspNetUsers u
 join Predlagatelj p on u.Id = p.AspNetUserId
