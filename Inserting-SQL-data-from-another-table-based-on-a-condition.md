@@ -1,4 +1,5 @@
-```DECLARE @predmetTypeId INT
+```
+DECLARE @predmetTypeId INT
 SET @predmetTypeId = 12
 
 Insert into AspNetUserUloga (AspNetUserId, UlogaId, PredmetTypeId, NaruciteljId)
